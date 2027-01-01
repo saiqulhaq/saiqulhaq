@@ -10,7 +10,6 @@ My RubyGems have been downloaded more than **2 million times**.
 | --- | --- | --- |
 | [dynamic_links](https://github.com/saiqulhaq/dynamic_links) | Self-hosted URL shortener for teams leaving Firebase Dynamic Links | [![Downloads](https://img.shields.io/gem/dt/dynamic_links)](https://rubygems.org/gems/dynamic_links) |
 | [firebase_dynamic_link](https://github.com/saiqulhaq/firebase_dynamic_link) | Ruby client for Firebase Dynamic Links, which shuts down on January 11, 2027 | [![Downloads](https://img.shields.io/gem/dt/firebase_dynamic_link)](https://rubygems.org/gems/firebase_dynamic_link) |
-| [lorebot](https://github.com/saiqulhaq/lorebot) | Slack bot that answers questions from your team's Markdown docs | [![Version](https://img.shields.io/github/v/tag/saiqulhaq/lorebot)](https://github.com/saiqulhaq/lorebot/tags) |
 | [simple_cache_lock](https://github.com/saiqulhaq/simple_cache_lock) | Stops concurrent processes from computing the same cache key | [![Downloads](https://img.shields.io/gem/dt/simple_cache_lock)](https://rubygems.org/gems/simple_cache_lock) |
 | [jekyll_bitly_next](https://github.com/saiqulhaq/jekyll_bitly_next) | Shortens links in Jekyll sites with Bitly | [![Downloads](https://img.shields.io/gem/dt/jekyll_bitly_next)](https://rubygems.org/gems/jekyll_bitly_next) |
 | [gemdock](https://github.com/saiqulhaq/gemdock) | Docker environments for developing Ruby gems | [![Downloads](https://img.shields.io/gem/dt/gemdock)](https://rubygems.org/gems/gemdock) |
