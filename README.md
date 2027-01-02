@@ -22,12 +22,27 @@ I write about Rails, databases and engineering management at [saiqulhaq.id](http
 - [Handling race conditions in Rails](https://saiqulhaq.id/handling-race-conditions-in-rails)
 - [Deploy Rails apps with Kamal using GitHub Actions](https://saiqulhaq.id/deploy-rails-apps-with-kamal-using-github-actions-a-complete-guide)
 
+### GitHub stats
+
+<a href="https://github.com/stats-organization/github-stats-extended">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=saiqulhaq&show_icons=true&include_all_commits=true&theme=dark_github" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=saiqulhaq&show_icons=true&include_all_commits=true&theme=light_github" alt="Saiqul's GitHub stats" />
+  </picture>
+</a>
+<a href="https://github.com/stats-organization/github-stats-extended">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=saiqulhaq&layout=compact&theme=dark_github" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=saiqulhaq&layout=compact&theme=light_github" alt="Saiqul's most used languages" />
+  </picture>
+</a>
+
 ### Find me
 
 [Blog](https://saiqulhaq.id) · [X](https://x.com/saiqulhaq) · [Stack Overflow](https://stackoverflow.com/users/1866752) · [RubyGems](https://rubygems.org/profiles/saiqulhaq)
 
 <details>
-<summary>GitHub stats and starred repos</summary>
+<summary>More metrics and starred repos</summary>
 
 ![GitHub metrics](https://raw.githubusercontent.com/saiqulhaq/saiqulhaq/main/metrics/github-metrics.svg)
 
