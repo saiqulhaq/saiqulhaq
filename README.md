@@ -1,5 +1,7 @@
 # Hi, I'm Saiqul 👋
 
+<img src="https://komarev.com/ghpvc/?username=saiqulhaq" alt="Profile views" />
+
 I'm the CTO of [Hungry Hub](https://hungryhub.com), a restaurant booking platform. I live in Malang, Indonesia, and mostly write Ruby.
 
 My RubyGems have been downloaded more than **2 million times**.
